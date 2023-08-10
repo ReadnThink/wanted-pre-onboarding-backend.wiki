@@ -9,27 +9,27 @@ width="100%" height="100%"/>
 ### 실패
 
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/be22cb13-c5b5-4595-8b4e-ed218dd876db" 
-width="80%" height="80%"/>
+width="100%" height="100%"/>
 
 # 로그인 
 
 ### 성공
 
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/995c2aaa-f2c5-4684-8acd-9d7382972689" 
-width="75%" height="75%"/>
+width="100%" height="100%"/>
 
 
 ### 실패
 
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/a97ebc99-03e3-4a81-8427-d58e80c0fcfb" 
-width="75%" height="75%"/>
+width="100%" height="100%"/>
 
 # 게시글 리스트 조회
   
 ### 성공
 
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/eee9b6a1-de29-4faf-978d-2248c9294776" 
-width="75%" height="75%"/> 
+width="100%" height="100%"/> 
 
 
 # 게시글 한건 조회
@@ -37,15 +37,15 @@ width="75%" height="75%"/>
 ### 성공
 
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/56df47dc-57ac-439e-9402-76947287e28e" 
-width="75%" height="75%"/> 
+width="100%" height="100%"/> 
 
 ### 실패
 
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/3fe0d37d-496f-49dd-b7ec-ad0ecbcea093" 
-width="75%" height="75%"/> 
+width="100%" height="100%"/> 
 
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/3419577d-deb3-4612-b5d6-e166a3eed2f7" 
-width="75%" height="75%"/> 
+width="100%" height="100%"/> 
 
 
 # 게시글 작성
@@ -53,12 +53,12 @@ width="75%" height="75%"/>
 ### 성공
   
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/4919598e-9c59-4928-8b61-d9ab3a8ed554" 
-width="75%" height="75%"/> 
+width="100%" height="100%"/> 
 
 ### 실패
 
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/2c63c48b-b23b-4bb5-bad0-72e4d3632b72" 
-width="75%" height="75%"/> 
+width="100%" height="100%"/> 
 
 
 # 게시글 수정
@@ -66,15 +66,15 @@ width="75%" height="75%"/>
 ### 성공
   
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/217ecab2-c42c-475e-acb8-e8f21ae6c68d" 
-width="75%" height="75%"/> 
+width="100%" height="100%"/> 
 
 ### 실패
 
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/5fdda332-2ed8-4a2a-b8b2-f051556f8bc0" 
-width="75%" height="75%"/>
+width="100%" height="100%"/>
 
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/e305faba-a335-4632-a991-55e40967d62c" 
-width="75%" height="75%"/>
+width="100%" height="100%"/>
 
 
 # 게시글 삭제
@@ -82,13 +82,13 @@ width="75%" height="75%"/>
 ### 성공
   
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/c8b07b9d-fab9-44b6-9511-e3c719273b31" 
-width="75%" height="75%"/>
+width="100%" height="100%"/>
 
 ### 실패
 
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/e96bf1af-b97e-4d2a-a124-b6537c244ecf" 
-width="75%" height="75%"/>
+width="100%" height="100%"/>
 
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/f6a93221-c8b9-42a3-9d8f-86f4a2731b87" 
-width="75%" height="75%"/>
+width="100%" height="100%"/>
 
