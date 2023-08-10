@@ -6,7 +6,7 @@
 ```
 
 
-#### Request
+### Request
 ```json
 {
   "email": "wnated@wanted.com",
@@ -14,9 +14,9 @@
 }
 ```
 
-#### Response
+### Response
 
-성공
+#### 성공
 ```json
 {
   "code": "200",
@@ -36,7 +36,7 @@
 }
 ```
 
-실패
+#### 실패
 ```json
 {
   "code": "400",
@@ -47,7 +47,6 @@
 }
 ```
 
-실패
 ```json
 {
   "code": "400",
@@ -59,7 +58,7 @@
 ```html
 🎯 [POST] /login
 ```
-#### Request
+### Request
 ```json
 {
   "email": "wnated@wanted.com",
@@ -67,9 +66,9 @@
 }
 ```
 
-#### Response
+### Response
 
-성공
+#### 성공
 ```json
 {
   "code": "200",
@@ -85,7 +84,7 @@ Response Header
 authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiLCJyb2xlIjoiVVNFUiIsImlkIjoyLCJleHAiOjE2OTIyNDQ2ODMsImVtYWlsIjoid25hdGVkQHdhbnRlZC5jb20ifQ.ulHmMgsdf3C-ni9lwZr1m-sP6JHKcEbZgPeQBsf1qMctkBDEv8p2O-kN9DFrnsnzcLQheLR8R7yhAg4V9tn3ag 
 ```
 
-실패
+#### 실패
 ```json
 {
   "code": "400",
@@ -98,7 +97,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 ```html
 🎯 [POST] /user/posts
 ```
-#### Request
+### Request
 ```json
 {
   "title": "원티드 백엔드 인텁십",
@@ -106,9 +105,9 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 }
 ```
 
-#### Response
+### Response
 
-성공
+#### 성공
 ```json
 {
   "code": "200",
@@ -117,7 +116,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 }
 ```
 
-실패
+#### 실패
 ```json
 {
   "code": "400",
@@ -131,9 +130,9 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 🎯 [GET] /posts?page=1&size=10
 ```
 
-#### Response
+### Response
 
-성공
+#### 성공
 ```json
 {
   "code": "200",
@@ -183,9 +182,9 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 🎯 [GET] /posts/{postId}
 ```
 
-#### Response
+### Response
 
-성공
+#### 성공
 ```json
 {
   "code": "200",
@@ -198,7 +197,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 }
 ```
 
-실패
+#### 실패
 ```json
 {
   "code": "404",
@@ -211,7 +210,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 ```html
 🎯 [POST] /user/posts/{postId}
 ```
-#### Request
+### Request
 ```json
 {
   "title": "제목을 수정합니다.",
@@ -219,9 +218,9 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 }
 ```
 
-#### Response
+### Response
 
-성공
+#### 성공
 ```json
 {
   "code": "200",
@@ -230,7 +229,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 }
 ```
 
-실패
+#### 실패
 ```json
 {
   "code": "404",
@@ -238,7 +237,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
   "data": null
 }
 ```
-실패
+
 ```json
 {
   "code": "400",
@@ -247,7 +246,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 }
 ```
 
-실패
+
 ```json
 {
   "code": "403",
@@ -260,9 +259,9 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 ```html
 🎯 [DELETE] /user/posts/{postId}
 ```
-#### Response
+### Response
 
-성공
+#### 성공
 ```json
 {
   "code": "200",
@@ -271,7 +270,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 }
 ```
 
-실패
+#### 실패
 ```json
 {
   "code": "404",
@@ -279,7 +278,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
   "data": null
 }
 ```
-실패
+
 ```json
 {
   "code": "400",
@@ -288,7 +287,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 }
 ```
 
-실패
+
 ```json
 {
   "code": "403",
