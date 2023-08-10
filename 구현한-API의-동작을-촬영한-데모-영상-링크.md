@@ -5,7 +5,7 @@
 ### 성공
 
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/a7ca1065-917f-44c3-8942-785a64304dd4" 
-width="80%" height="80%"/>
+width="90%" height="90%"/>
 
 ### 실패
 
