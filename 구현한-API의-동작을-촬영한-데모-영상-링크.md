@@ -122,6 +122,7 @@ https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/854
 
 
 https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/0046615d-2e61-48a2-8e76-bc3b0af9fe11
+
 https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/7e613fe0-0682-4881-ab55-729bbe1efe8d
 
 </div>
