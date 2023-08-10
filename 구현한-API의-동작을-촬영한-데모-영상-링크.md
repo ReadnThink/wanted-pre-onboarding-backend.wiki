@@ -20,7 +20,7 @@ https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/a12
 </div>
 </details>
 
-***
+
 
 
 <details>
@@ -42,7 +42,7 @@ https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/ecd
 </div>
 </details>
 
-***
+
 
 
 <details>
@@ -57,8 +57,6 @@ https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/a23
 
 </div>
 </details>
-
-***
 
 
 <details>
