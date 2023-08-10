@@ -1,5 +1,5 @@
 
-### 과제 1. 사용자 회원가입 엔드포인트 <br/>
+## 과제 1. 사용자 회원가입 엔드포인트 <br/>
 
 ```html
 🎯 [POST] /join
@@ -64,7 +64,7 @@
   "data": null
 }
 ```
-### 과제 2. 사용자 로그인 엔드포인트 <br/>
+## 과제 2. 사용자 로그인 엔드포인트 <br/>
 ```html
 🎯 [POST] /login
 ```
@@ -103,7 +103,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 }
 ```
 
-### 과제 3. 새로운 게시글을 생성하는 엔드포인트 <br/>
+## 과제 3. 새로운 게시글을 생성하는 엔드포인트 <br/>
 ```html
 🎯 [POST] /user/posts
 ```
@@ -135,7 +135,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 }
 ```
 
-### 과제 4. 게시글 목록을 조회하는 엔드포인트 <br/>
+## 과제 4. 게시글 목록을 조회하는 엔드포인트 <br/>
 ```html
 🎯 [GET] /posts?page=1&size=10
 ```
@@ -187,7 +187,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 }
 ```
 
-### 과제 5. 특정 게시글을 조회하는 엔드포인트 <br/>
+## 과제 5. 특정 게시글을 조회하는 엔드포인트 <br/>
 ```html
 🎯 [GET] /posts/{postId}
 ```
@@ -216,7 +216,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 }
 ```
 
-### 과제 6. 특정 게시글을 수정하는 엔드포인트 <br/>
+## 과제 6. 특정 게시글을 수정하는 엔드포인트 <br/>
 ```html
 🎯 [POST] /user/posts/{postId}
 ```
@@ -265,7 +265,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 }
 ```
 
-### 과제 7. 특정 게시글을 삭제하는 엔드포인트 <br/>
+## 과제 7. 특정 게시글을 삭제하는 엔드포인트 <br/>
 ```html
 🎯 [DELETE] /user/posts/{postId}
 ```
