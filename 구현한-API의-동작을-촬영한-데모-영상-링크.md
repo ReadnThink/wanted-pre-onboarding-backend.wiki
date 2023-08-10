@@ -4,21 +4,14 @@
 
 ### 성공
 
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/929dab4c-43a7-4434-8e35-98c0af1af2c1
+![회원가입-성공](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/a7ca1065-917f-44c3-8942-785a64304dd4)
 
 ### 실패
 
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/f0acf9e3-b2c5-45bb-89cb-f5d4cd1543a4
-
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/a121bfc6-074f-4e3a-9cc1-b12d4e8c6866
-
-
+![회원가입-유효성검사](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/be22cb13-c5b5-4595-8b4e-ed218dd876db)
 
 </div>
 </details>
-
-
-
 
 <details>
 <summary>로그인 </summary>
@@ -26,104 +19,84 @@ https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/a12
 
 ### 성공
 
-
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/221c03f4-c882-4230-86b8-b68d62b7ad5b
-
-
+![로그인성공](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/995c2aaa-f2c5-4684-8acd-9d7382972689)
 
 ### 실패
 
-
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/ecd2875d-d7c0-4f0e-a336-498181005bef
+![로그인유효성검사](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/a97ebc99-03e3-4a81-8427-d58e80c0fcfb)
 
 </div>
 </details>
-
-
-
 
 <details>
 <summary>게시글 리스트 조회 </summary>
 <div markdown="1">
-
+  
 ### 성공
-
-
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/a2352005-37dc-41fa-b3de-852505aca01f
-
+ 
+![리스트조회](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/eee9b6a1-de29-4faf-978d-2248c9294776)
 
 </div>
 </details>
-
-
 <details>
 <summary>게시글 한건 조회 </summary>
 <div markdown="1">
-
+  
 ### 성공
-
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/dcc02796-d32a-4f9b-9549-66e70583e7de
-
+  
+![게시글한건조회-성공](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/56df47dc-57ac-439e-9402-76947287e28e)
 
 ### 실패
 
+![게시글한건조회-실패](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/3fe0d37d-496f-49dd-b7ec-ad0ecbcea093)
 
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/ce237e69-c334-411a-8b40-537b3e238455
-
-
+![게시글한건조회-실패2](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/3419577d-deb3-4612-b5d6-e166a3eed2f7)
 
 </div>
 </details>
-
 <details>
 <summary>게시글 작성 </summary>
 <div markdown="1">
-
+  
 ### 성공
-
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/e717753b-9f99-4e0d-946a-44b7e9ce8eaf
+  
+![게시글작성-성공](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/4919598e-9c59-4928-8b61-d9ab3a8ed554)
 
 ### 실패
 
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/b53b3246-b434-4be7-9bf2-4b3c354352d6
-
+![게시글작성-실패](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/2c63c48b-b23b-4bb5-bad0-72e4d3632b72)
 
 </div>
 </details>
-
 <details>
 <summary>게시글 수정 </summary>
 <div markdown="1">
-
+  
 ### 성공
-
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/159e8864-2eee-4c9e-a1ac-f40fa4d641d1
-
+  
+![게시글수정-성공](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/217ecab2-c42c-475e-acb8-e8f21ae6c68d)
 
 ### 실패
 
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/53ff0fb8-87fe-40ab-a0e6-56a441be7a83
+![게시글수정-실패](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/5fdda332-2ed8-4a2a-b8b2-f051556f8bc0)
 
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/0b8ed51b-39fe-40a9-8a42-dae0d9a3a988
+![게시글수정-실패2](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/e305faba-a335-4632-a991-55e40967d62c)
 
 </div>
 </details>
-
 <details>
 <summary>게시글 삭제 </summary>
 <div markdown="1">
-
+  
 ### 성공
-
-
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/85426801-f8cb-4be9-9ada-b5e9443b2c18
+  
+![게시글삭제-성공](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/c8b07b9d-fab9-44b6-9511-e3c719273b31)
 
 ### 실패
 
+![게시글삭제-실패](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/e96bf1af-b97e-4d2a-a124-b6537c244ecf)
 
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/0046615d-2e61-48a2-8e76-bc3b0af9fe11
-
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/7e613fe0-0682-4881-ab55-729bbe1efe8d
+![게시글삭제-실패2](https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/f6a93221-c8b9-42a3-9d8f-86f4a2731b87)
 
 </div>
 </details>
