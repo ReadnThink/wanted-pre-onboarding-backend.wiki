@@ -1,6 +1,3 @@
-
-https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/929dab4c-43a7-4434-8e35-98c0af1af2c1
-
 <details>
 <summary>회원가입 </summary>
 <div markdown="1">
