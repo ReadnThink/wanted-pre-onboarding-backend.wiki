@@ -5,12 +5,12 @@
 ### 성공
 
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/a7ca1065-917f-44c3-8942-785a64304dd4" 
-width="75%" height="75%"/>
+width="80%" height="80%"/>
 
 ### 실패
 
 <img src="https://github.com/ReadnThink/wanted-pre-onboarding-backend/assets/103480627/be22cb13-c5b5-4595-8b4e-ed218dd876db" 
-width="75%" height="75%"/>
+width="80%" height="80%"/>
 
 
 </div>
