@@ -29,10 +29,8 @@
 ```json
 {
   "code": "400",
-  "message": "유효성검사 실패",
-  "data": {
-    "email": "이메일 조건: @ 포함"
-  }
+  "message": "이메일 조건: '@'가 포함되어야 합니다.",
+  "data": null
 }
 ```
 
@@ -40,10 +38,8 @@
 ```json
 {
   "code": "400",
-  "message": "유효성검사 실패",
-  "data": {
-    "password": "비밀번호 조건: 8자 이상"
-  }
+  "message": "비밀번호 조건: 8자 이상이어야 합니다.",
+  "data": null
 }
 ```
 
@@ -250,7 +246,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 ```json
 {
   "code": "403",
-  "message": "게시글을 수정/삭제 할 수 있는 사용자는 게시글 작성자만이어야 합니다.",
+  "message": "게시글을 수정/삭제는 게시글 작성자만 가능합니다.",
   "data": null
 }
 ```
@@ -291,7 +287,7 @@ authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ3YW50ZWQiL
 ```json
 {
   "code": "403",
-  "message": "게시글을 수정/삭제 할 수 있는 사용자는 게시글 작성자만이어야 합니다.",
+  "message": "게시글을 수정/삭제는 게시글 작성자만 가능합니다.",
   "data": null
 }
 ```
